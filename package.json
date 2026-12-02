@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/process",
-  "version": "0.0.88",
+  "version": "0.0.89",
   "description": "Node process handlers",
   "keywords": [
     "Node",
